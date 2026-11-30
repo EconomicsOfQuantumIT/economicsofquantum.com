@@ -72,7 +72,7 @@ p { margin: 0; }
 .about .narrow { display: flex; flex-direction: column; gap: 22px; }
 .about p { font-size: 22px; line-height: 1.55; font-weight: 300; }
 .logos { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: center; margin-top: 24px; }
-.logo { background: #fff; border: 1px solid #e3e7ee; border-radius: 8px; padding: 14px 20px; }
+.logo { background: #fff; }
 .logo img { height: 60px; width: auto; }
 .logo img.short { height: 46px; }
 @media (max-width: 900px) { .about .trace { display: none; } .about p { font-size: 19px; } }
