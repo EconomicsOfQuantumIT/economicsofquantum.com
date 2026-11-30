@@ -72,6 +72,8 @@ p { margin: 0; }
   .circuit { display: none; }
 }
 
+.theme { font-size: clamp(15px, min(1.5vw, 2.3vh), 22px); letter-spacing: .04em; color: var(--soft-accent); font-style: italic; margin-bottom: clamp(10px, 2vh, 22px); }
+
 /* ---------- About ---------- */
 .about { position: relative; padding: 72px 0; }
 .about .trace { position: absolute; left: 112px; top: 0; height: 120px; width: 2px; background: var(--accent); }
@@ -99,6 +101,18 @@ p { margin: 0; }
 .cfp h2 { font-size: 40px; letter-spacing: .12em; color: var(--head); }
 .cfp ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; }
 .cfp a { color: var(--accent-dark); }
+.cfp-title { font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.35; color: var(--head); letter-spacing: .03em; }
+.cfp-theme { font-size: 20px; font-style: italic; color: var(--accent-dark); }
+.cfp-facts { margin: 4px 0 8px; display: flex; flex-direction: column; gap: 6px; padding: 18px 22px; background: #fff; border-left: 4px solid var(--accent); }
+.cfp-facts div { display: grid; grid-template-columns: 180px 1fr; gap: 12px; }
+.cfp-facts dt { font-weight: 800; color: var(--head); }
+.cfp-facts dd { margin: 0; }
+@media (max-width: 600px) { .cfp-facts div { grid-template-columns: 1fr; gap: 0; } }
+.questions { margin: 8px 0; padding-left: 24px; display: flex; flex-direction: column; gap: 20px; }
+.questions li::marker { font-weight: 800; color: var(--accent-dark); }
+.questions h3, .cfp h3.sub { margin: 0 0 6px; font-size: 19px; line-height: 1.4; color: var(--head); }
+.cfp h3.sub { font-family: var(--display); font-size: 22px; letter-spacing: .08em; margin-top: 28px; }
+.cfp a { word-break: break-word; }
 .submit-box { margin-top: 16px; padding: 24px 28px; background: #fff; border: 2px solid var(--base); display: flex; flex-direction: column; gap: 8px; }
 .submit-box b { font-size: 18px; color: var(--head); }
 .submit-box a { font-weight: 600; word-break: break-all; }
