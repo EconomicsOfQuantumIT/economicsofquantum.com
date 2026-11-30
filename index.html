@@ -145,5 +145,14 @@
   Economics of Quantum Information Technologies Conference · University of Southern California · <a href="mailto:economicsofquantumit@gmail.com">economicsofquantumit@gmail.com</a>
 </footer>
 
+<script>
+  // Size the landing section to exactly one screen below the menu bar.
+  (function () {
+    var nav = document.querySelector('.nav');
+    function fit() { document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px'); }
+    fit(); window.addEventListener('resize', fit);
+    if (document.fonts) document.fonts.ready.then(fit);
+  })();
+</script>
 </body>
 </html>
